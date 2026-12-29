@@ -1,0 +1,14 @@
+# game files and builder output
+*.iso
+*.xex
+*.elf
+main.bin
+ptbr.bin
+maximo.iso
+texturas.bin
+microvu*/*.bin
+trabalho/
+Maximo vs Army of Zin/
+__pycache__/
+*.7z
+*.zip

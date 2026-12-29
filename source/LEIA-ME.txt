@@ -1,0 +1,33 @@
+MAXIMO VS ARMY OF ZIN PARA XBOX 360 - MONTADOR
+Feito por Ryutta
+
+Este pacote NÃO tem o jogo. Ele monta o port no seu PC usando a SUA cópia do jogo.
+
+VOCÊ PRECISA DE
+- Windows 10 ou 11 de 64 bits, com uns 6 GB livres. Não precisa instalar nada.
+- A ISO da versão EUROPEIA do jogo (código SLES-51759), feita do seu próprio disco.
+  As versões americana, japonesa e coreana não funcionam.
+- Um Xbox 360 desbloqueado que abra arquivos .xex.
+
+COMO MONTAR
+1. Extraia o zip em uma pasta simples, por exemplo C:\Maximo.
+2. Arraste a sua ISO para cima de MONTAR.bat.
+3. Espere aparecer PRONTO (alguns minutos).
+4. Copie a pasta "Maximo vs Army of Zin" para a pasta de jogos do Xbox e abra o default.xex.
+
+O QUE TEM
+- Menus e legendas em português do Brasil, inglês, francês, alemão e espanhol. Vozes em inglês.
+- 720p em tela larga, 60 quadros por segundo, botões do Xbox na tela, salvamento no Xbox.
+- BACK + START fecha o jogo.
+
+TEXTURAS HD
+São trabalho do Panda_Venom: https://gbatemp.net/threads/maximo-vs-army-of-zin-usa-hd-remaster.621528/
+Gostou? Apoie o autor em https://ko-fi.com/pandavenom
+- Pacote COMPLETO: já vêm no arquivo texturas.bin, convertidas para o Xbox. Para jogar sem elas, apague esse arquivo antes de montar.
+- Pacote LEVE: baixe na página do autor e ponha Maximo_vs_Army_of_Zin.7z ao lado de MONTAR.bat antes de montar. O montador converte sozinho.
+
+DEU PROBLEMA?
+- "Esta ISO não é a europeia": confira o SHA-1. O esperado é b7b9f37270577c681193507a05a407ef8f65174e
+- O antivírus pode estranhar a janela preta. O código está todo na pasta "fonte", para quem quiser conferir.
+
+POR FAVOR, não publique a pasta montada: ela tem o jogo dentro. Compartilhe este montador.

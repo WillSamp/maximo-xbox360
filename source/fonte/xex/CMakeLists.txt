@@ -1,0 +1,21 @@
+cmake_minimum_required(VERSION 3.25)
+project(maximo C)
+# GERADO: pasta com a saida de recomp/converter.py
+file(GLOB CODIGO ${GERADO}/*.c)
+file(GLOB RUNTIME ${CMAKE_CURRENT_SOURCE_DIR}/../runtime/*.c)
+option(RECEITAS "alterna modos da VU1 durante a partida e registra os tempos" OFF)
+if(RECEITAS)
+  add_compile_definitions(VU_RECEITAS)
+endif()
+add_executable(maximo main.c gpu.c ${RUNTIME} ${CODIGO})
+target_include_directories(maximo PRIVATE ../runtime ${GERADO})
+set_target_properties(maximo PROPERTIES C_STANDARD 17 C_EXTENSIONS ON)
+target_compile_options(maximo PRIVATE -ffp-contract=off -fno-strict-aliasing -w -include ${CMAKE_CURRENT_SOURCE_DIR}/xenia.h)
+set_source_files_properties(${CODIGO} PROPERTIES COMPILE_OPTIONS "-O2;-maltivec")
+set_source_files_properties(${GERADO}/vu_gerado.c PROPERTIES COMPILE_OPTIONS "-O2;-maltivec;-mtune=7450;-mvmx128;-frename-registers")   # agenda melhor as contas vetoriais que o padrao (cell)
+file(GLOB JOGO ${GERADO}/cod_*.c)
+set_source_files_properties(${JOGO} PROPERTIES COMPILE_OPTIONS "-O2;-maltivec;-mvmx128;-fstrict-aliasing")   # ver "Memoria do jogo" em ps2rt.h
+set_source_files_properties(${RUNTIME} main.c gpu.c PROPERTIES COMPILE_OPTIONS "-O2;-maltivec")
+set_source_files_properties(${CMAKE_CURRENT_SOURCE_DIR}/../runtime/gs.c PROPERTIES COMPILE_OPTIONS "-O2;-maltivec;-mtune=7450;-mvmx128;-frename-registers")   # lotes: mesmas opcoes da VU1, ~7% menos ciclos no modelo
+xsdk_add_shaders(maximo tela.vert tela.frag neblina.frag suave.frag)
+xsdk_add_xex(maximo TITLE_ID 0x4D5807D3 NAME "Maximo vs Army of Zin")

@@ -1,0 +1,22 @@
+MAXIMO VS ARMY OF ZIN - XBOX 360
+Port de fã, sem fins comerciais / Non-commercial fan port. Não é um produto oficial / Not an official product.
+
+Port, tradução PT-BR, testes no console / Port, PT-BR translation, console testing ... Ryutta
+
+Jogo original / Original game ............... Capcom (2003). Personagem / Character: Susumu Matsushita
+xsdk (SDK aberto / open Xbox 360 SDK) ....... Mena / xenosworks (MIT) - https://github.com/xenosworks/xsdk
+   inclui código de / includes code from .... libxenon (free60.org) e/and Xenia (BSD)
+GCC e/and Binutils .......................... Free Software Foundation (GPLv3)
+newlib ...................................... Red Hat e colaboradores / and contributors
+xxHash ...................................... Yann Collet (BSD) - https://github.com/Cyan4973/xxHash
+stb_dxt ..................................... Fabian Giesen, Sean Barrett (domínio público / public domain)
+Python ...................................... Python Software Foundation
+Ajuste de tela larga / Widescreen values .... repositório de patches do PCSX2 / PCSX2 patches repository
+Texturas HD / HD textures ................... Panda_Venom - https://gbatemp.net/threads/maximo-vs-army-of-zin-usa-hd-remaster.621528/
+   Convertidas para o Xbox 360, sem outras mudanças / converted for the Xbox 360, otherwise unchanged
+   Apoie o autor / support the author: https://ko-fi.com/pandavenom
+Referência das texturas HD / HD texture lookup reference ... PCSX2
+Testes no PC / PC testing ................... Xenia Canary
+Fonte Cinzel / Cinzel typeface .............. Natanael Gama (OFL)
+
+Marcas e o jogo pertencem aos seus donos / Trademarks and the game belong to their owners.
