@@ -19,6 +19,7 @@ FEATURES
 - Menus and subtitles in English, French, German, Spanish and Brazilian Portuguese. English voices.
 - 720p widescreen, 60 frames per second, Xbox buttons on screen, saves on the Xbox.
 - BACK + START quits the game.
+- Two covers and a background for your dashboard, in the game folder.
 
 HD TEXTURES
 They are Panda_Venom's work: https://gbatemp.net/threads/maximo-vs-army-of-zin-usa-hd-remaster.621528/

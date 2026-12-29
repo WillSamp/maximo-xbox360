@@ -23,6 +23,7 @@ Você precisa da sua cópia do jogo. O download é um montador: ele lê a sua IS
 - Português do Brasil, inglês, francês, alemão e espanhol. O português entra no lugar do italiano. As vozes são em inglês.
 - Botões do Xbox na tela, vibração e jogo salvo no dispositivo que você escolher.
 - Vídeos com legenda. BACK pula.
+- Duas capas e um fundo para o seu painel, na pasta do jogo.
 
 O jogo inteiro foi zerado em um console de verdade.
 

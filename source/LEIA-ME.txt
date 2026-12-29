@@ -19,6 +19,7 @@ O QUE TEM
 - Menus e legendas em português do Brasil, inglês, francês, alemão e espanhol. Vozes em inglês.
 - 720p em tela larga, 60 quadros por segundo, botões do Xbox na tela, salvamento no Xbox.
 - BACK + START fecha o jogo.
+- Duas capas e um fundo para o seu painel, na pasta do jogo.
 
 TEXTURAS HD
 São trabalho do Panda_Venom: https://gbatemp.net/threads/maximo-vs-army-of-zin-usa-hd-remaster.621528/

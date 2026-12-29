@@ -5,7 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 AQUI = os.path.dirname(os.path.abspath(__file__)); FONTE = os.path.join(AQUI, 'fonte'); TRAB = os.path.join(AQUI, 'trabalho'); SAIDA = os.path.join(AQUI, 'Maximo vs Army of Zin')
 GCC = os.path.join(AQUI, 'compilador', 'bin', 'powerpc-xsdk-elf-gcc.exe'); XSDK = os.path.join(AQUI, 'xsdk'); PY = sys.executable
 SHA1 = 'b7b9f37270577c681193507a05a407ef8f65174e'; ELF = 'SLES_517.59'
-PT = __import__('locale').getlocale()[0] or ''; PT = PT.lower().startswith(('pt', 'portug')); T = lambda pt, en: pt if PT else en
+PT = __import__('locale').getlocale()[0] or ''; PT = PT.lower().startswith(('pt', 'portug')) and os.environ.get('MAXIMO_LANG') != 'en'; T = lambda pt, en: pt if PT else en
 class Erro(Exception): pass
 for f_ in (sys.stdout, sys.stderr): f_.reconfigure(encoding='utf-8', errors='replace')
 def diz(s): print(s, flush=True)
@@ -92,6 +92,7 @@ def main(args):
     copia_iso(iso, os.path.join(SAIDA, 'maximo.iso')); tx = texturas(args)
     if tx: shutil.copyfile(tx, os.path.join(SAIDA, 'texturas.bin'))
     else: diz(T('   Sem texturas HD (sao opcionais; veja o LEIA-ME)', '   No HD textures (they are optional; see README)'))
+    if os.path.isdir(os.path.join(AQUI, 'extras')): shutil.copytree(os.path.join(AQUI, 'extras'), SAIDA, dirs_exist_ok=True)   # capas e fundo para o painel
     shutil.copyfile(os.path.join(AQUI, 'CREDITOS.txt'), os.path.join(SAIDA, 'CREDITOS.txt')); shutil.rmtree(TRAB, ignore_errors=True)
     diz(T('\nPRONTO em %d min %02d s! Copie a pasta "Maximo vs Army of Zin" para a pasta de jogos do seu Xbox 360.\nNao publique essa pasta: ela tem o jogo dentro. Para compartilhar, mande o montador.', '\nDONE in %d min %02d s! Copy the "Maximo vs Army of Zin" folder to your Xbox 360 games folder.\nDo not share that folder: it contains the game. Share this builder instead.') % divmod(int(time.time() - t0), 60))
 if __name__ == '__main__':

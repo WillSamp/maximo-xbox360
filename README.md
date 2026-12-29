@@ -23,6 +23,7 @@ You need your own copy of the game. The download is a builder: it reads your ISO
 - English, French, German, Spanish and Brazilian Portuguese. Portuguese takes the place of Italian. Voices are in English.
 - Xbox buttons on screen, rumble, and saves on the storage device you pick.
 - Movies with subtitles. Press BACK to skip them.
+- Two covers and a background for your dashboard, in the game folder.
 
 The whole game has been played from start to finish on a real console.
 
